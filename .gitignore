@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+organizer.log
+venv/
+.env
+undo_history.json

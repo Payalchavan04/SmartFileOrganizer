@@ -1,0 +1,10 @@
+{
+  "Images": ["jpg", "jpeg", "png", "gif", "bmp", "tiff", "webp"],
+  "Videos": ["mp4", "mkv", "mov", "avi", "wmv"],
+  "Documents": ["pdf", "doc", "docx", "txt", "rtf"],
+  "Spreadsheets": ["xls", "xlsx", "csv"],
+  "Presentations": ["ppt", "pptx"],
+  "Audio": ["mp3", "wav", "aac"],
+  "Archives": ["zip", "rar", "7z", "tar", "gz"],
+  "Code": ["py", "js", "java", "html", "css"]
+}
